@@ -1,0 +1,26 @@
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+
+# Build artifacts
+dist/
+*.crx
+*.pem
+
+# Secrets — NEVER commit your API key
+.env
+.env.local
+secrets.json
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Node (if you add a build step later)
+node_modules/
+package-lock.json
+
+# Logs
+*.log
